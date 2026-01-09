@@ -109,7 +109,7 @@ Full-screen project showcase:
 - Email: adilraxiq64@gmail.com
 - Phone: 03494996898
 - GitHub: [@muhammadadil0](https://github.com/muhammadadil0)
-- Location: Mardan
+- Location: Shergarh, Mardan
 
 **Yousaf Maaz**
 - Email: yousafmaaz.kakakhel@gmail.com
